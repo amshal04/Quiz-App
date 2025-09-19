@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background: #EEAECA;
+  background: linear-gradient(296deg, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  text-align: center;
+  width: 100%;
+  max-width: 600px;
+}
+
+h1 {
+  font-size: 4.5rem;
+  color: crimson;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+#questions {
+  font-size: 2rem;
+  font-weight: 900;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+input[type="radio"] {
+  accent-color: black;
+  margin-right: 15px;
+}
+
+label {
+  background-color: black;
+  color: white;
+  padding: 12px 15px;
+  display: inline-block;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  max-width: 90%;
+}
+
+label:hover {
+  background-color: #e0e0e0;
+  color: black;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 20px;
+  background: linear-gradient(to right, #ff7aa2, #ff4f81); 
+  color: white;
+  border: none;
+  font-size: 1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+button:hover:enabled {
+  background: linear-gradient(to right, #ff3c78, #d30f40); 
+  color: white;
+  font-weight: bold;
+  transform: scale(1.05);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+button:disabled {
+  background: linear-gradient(to right, #f5a1b8, #f08ba6); 
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+button.selected {
+  background: linear-gradient(to right, #ff0055, #b3003b); 
+  font-weight: bold;
+  transform: scale(1.08);
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.35);
+}
+
+.my-gradient-btn {
+  background: linear-gradient(to right, #ff9acb, #ff5fa2) !important; 
+  color: white !important;
+  font-weight: bold;
+  border-radius: 8px;
+  padding: 10px 20px;
+  border: none;
+  transition: all 0.3s ease-in-out;
+}
+.my-gradient-btn:hover {
+  background: linear-gradient(to right, #ff4f9d, #d30f40) !important; 
+  opacity: 1;
+  transform: scale(1.08);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.my-gradient-popup {
+  background: linear-gradient(to right, rgb(221, 136, 169), rgb(178, 214, 238)) !important;
+  color: white;
+  border-radius: 12px !important;
+  padding: 20px !important;
+}
+
+.restartBtn {
+  background-color: #da6487 !important;
+  color: white !important;
+  border: none;
+  font-size: 16px;
+  padding: 10px 20px !important;
+  border-radius: 10px !important;
+  transition: background-color 0.3s ease;
+}
+
+.restartBtn:hover {
+  background-color: #d30f40 !important;
+  color: black !important;
+}
+
+.hide {
+  display: none;
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  #questions {
+    font-size: 1.2rem;
+  }
+
+  label {
+    font-size: 0.9rem;
+  }
+}
